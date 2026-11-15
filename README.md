@@ -1,8 +1,8 @@
 <p align="center"><img src="https://raw.githubusercontent.com/AlpenWarden/deckwarden/main/public/icon-192.png" width="88" alt="Deckwarden shield"></p>
 
-# AlpenWarden
+# Alpenglow
 
-I build [Deckwarden](https://deckwarden.gg), a free deck builder for **Magic: The Gathering Commander** and the **One Piece Card Game**. I also run the **AlpenGlowCollective** Discord community.
+I build [Deckwarden](https://deckwarden.gg), a free deck builder for **Magic: The Gathering Commander** and the **One Piece Card Game**.
 
 Deckwarden supports guest deck building, live legality checks, and shareable deck pages.
 
